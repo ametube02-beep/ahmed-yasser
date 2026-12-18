@@ -644,7 +644,7 @@ footer{background:var(--navy);color:#B9C8E8;padding:46px 0 30px;margin-top:0}
         <a class="btn btn-gold" href="https://www.youtube.com/@baytalnahw" target="_blank" rel="noopener">افتح القناة على يوتيوب</a>
       </div>
       <div class="vid-note">
-        <span class="live"><i></i> بيتحدّث تلقائيًا كل ساعتين</span>
+        <span class="live"><i></i> بيتحدّث تلقائيًا كل ساعة</span>
         <span id="vidStatus"></span>
       </div>
     </div>
@@ -738,33 +738,58 @@ footer{background:var(--navy);color:#B9C8E8;padding:46px 0 30px;margin-top:0}
 (function(){
   var grid=document.getElementById('vidGrid');
   if(!grid) return;
+  var ENDPOINT='https://script.google.com/macros/s/AKfycbwKJI9jWCydIHHcasCpeeKAuGvNFtrPXsygeOvfW0Pr_T8J8yJGdJi6kXhxqY1xP15B/exec';
   var months=['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
   function esc(t){return String(t).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
-  function fail(){grid.style.display='none';var f=document.getElementById('vidFallback');if(f)f.style.display='block';}
-  fetch('videos.json',{cache:'no-store'})
-    .then(function(r){ if(!r.ok) throw new Error('http'); return r.json(); })
-    .then(function(d){
-      var v=(d&&d.videos)||[];
-      if(!v.length){ fail(); return; }
-      grid.innerHTML=v.slice(0,6).map(function(x){
-        var dt=new Date(x.published);
-        var date=isNaN(dt)?'' : dt.getDate()+' '+months[dt.getMonth()]+' '+dt.getFullYear();
-        var url=esc(x.url), title=esc(x.title);
-        return '<article class="vid">'+
-          '<a class="vid-thumb" href="'+url+'" target="_blank" rel="noopener" aria-label="'+title+'">'+
-            '<img src="'+esc(x.thumb)+'" alt="" loading="lazy">'+
-            '<span class="vid-play"></span>'+
-          '</a>'+
-          '<div class="vid-body">'+
-            '<h3 class="vid-title"><a href="'+url+'" target="_blank" rel="noopener">'+title+'</a></h3>'+
-            '<span class="vid-date">'+date+'</span>'+
-          '</div>'+
-        '</article>';
-      }).join('');
-      var st=document.getElementById('vidStatus');
-      if(st && d.updated){ var u=new Date(d.updated); if(!isNaN(u)) st.textContent='آخر تحديث للقائمة: '+u.toLocaleString('ar-EG',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'}); }
-    })
-    .catch(fail);
+  function fail(){grid.style.display='none';grid.setAttribute('data-source','none');var f=document.getElementById('vidFallback');if(f)f.style.display='block';}
+  function fetchJSON(url,ms){
+    return new Promise(function(resolve,reject){
+      var done=false;
+      var timer=setTimeout(function(){ if(!done){done=true;reject(new Error('timeout'));} }, ms);
+      fetch(url,{cache:'no-store'}).then(function(r){
+        if(!r.ok) throw new Error('http '+r.status);
+        return r.json();
+      }).then(function(d){
+        if(done) return; done=true; clearTimeout(timer); resolve(d);
+      }).catch(function(e){
+        if(done) return; done=true; clearTimeout(timer); reject(e);
+      });
+    });
+  }
+  function render(d,source){
+    var v=(d&&d.videos)||[];
+    if(!v.length) throw new Error('empty');
+    grid.style.display='';
+    grid.setAttribute('data-source',source);
+    grid.innerHTML=v.slice(0,6).map(function(x){
+      var dt=new Date(x.published);
+      var date=isNaN(dt)?'' : dt.getDate()+' '+months[dt.getMonth()]+' '+dt.getFullYear();
+      var url=esc(x.url), title=esc(x.title);
+      return '<article class="vid">'+
+        '<a class="vid-thumb" href="'+url+'" target="_blank" rel="noopener" aria-label="'+title+'">'+
+          '<img src="'+esc(x.thumb)+'" alt="" loading="lazy">'+
+          '<span class="vid-play"></span>'+
+        '</a>'+
+        '<div class="vid-body">'+
+          '<h3 class="vid-title"><a href="'+url+'" target="_blank" rel="noopener">'+title+'</a></h3>'+
+          '<span class="vid-date">'+date+'</span>'+
+        '</div>'+
+      '</article>';
+    }).join('');
+    var f=document.getElementById('vidFallback'); if(f) f.style.display='none';
+    var st=document.getElementById('vidStatus');
+    if(st && d.updated){ var u=new Date(d.updated); if(!isNaN(u)) st.textContent='آخر تحديث للقائمة: '+u.toLocaleString('ar-EG',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'}); }
+  }
+  function load(){
+    return fetchJSON(ENDPOINT,7000)
+      .then(function(d){ render(d,'endpoint'); })
+      .catch(function(){
+        return fetchJSON('videos.json',7000).then(function(d){ render(d,'fallback'); });
+      })
+      .catch(fail);
+  }
+  window.__loadVideos=load;
+  load();
 })();
 </script>
 </body>

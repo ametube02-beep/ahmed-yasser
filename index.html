@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>أ/ أحمد ياسر فرحات — مدرس اللغة العربية</title>
+<meta name="description" content="أ/ أحمد ياسر فرحات — مدرس اللغة العربية للمرحلتين الابتدائية والإعدادية. شرح مبسّط للنحو والقراءة والإملاء والتعبير، ودروس يومية على قناة «بيت النحو».">
+<meta property="og:title" content="أ/ أحمد ياسر فرحات — مدرس اللغة العربية">
+<meta property="og:description" content="شرح مبسّط للغة العربية للمرحلتين الابتدائية والإعدادية، ودروس يومية على قناة «بيت النحو».">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0A1F4D">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230A1F4D'/%3E%3Ccircle cx='32' cy='32' r='23' fill='none' stroke='%23FFC23C' stroke-width='2.5'/%3E%3Ctext x='32' y='45' font-family='serif' font-size='34' font-weight='700' fill='%23FFC23C' text-anchor='middle'%3E%D8%A3%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Reem+Kufi:wght@400;500;600;700&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#081A40;
+  --navy-2:#0A1F4D;
+  --royal:#1447C7;
+  --blue:#2168F5;
+  --gold:#FFC23C;
+  --gold-2:#FFA400;
+  --cream:#FFF7E8;
+  --ink:#101B33;
+  --muted:#5C6A88;
+  --line:#E5E9F4;
+  --white:#fff;
+  --shadow-sm:0 4px 14px rgba(8,26,64,.07);
+  --shadow:0 18px 44px rgba(8,26,64,.12);
+  --shadow-lg:0 30px 70px rgba(8,26,64,.20);
+  --r:22px;
+  --max:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Tajawal',system-ui,-apple-system,'Segoe UI',sans-serif;
+  background:var(--cream);
+  color:var(--ink);
+  line-height:1.85;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{font-family:'Reem Kufi',sans-serif;line-height:1.35;font-weight:700;letter-spacing:0}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 22px}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.header-in{
+  display:flex;align-items:center;gap:16px;
+  min-height:76px;justify-content:space-between;
+}
+.brand{display:flex;align-items:center;gap:12px;flex-shrink:0}
+.brand-mark{width:46px;height:46px;flex:0 0 46px}
+.brand-txt{display:flex;flex-direction:column;line-height:1.25}
+.brand-name{font-family:'Reem Kufi',sans-serif;font-weight:700;font-size:1.02rem;color:var(--navy)}
+.brand-sub{font-size:.72rem;color:var(--muted);font-weight:500;letter-spacing:.02em}
+.nav{display:flex;align-items:center;gap:6px}
+.nav a{
+  padding:9px 14px;border-radius:12px;font-weight:600;font-size:.94rem;color:#33415e;
+  transition:.18s;
+}
+.nav a:hover{background:#EEF2FC;color:var(--royal)}
+.nav .nav-cta{
+  background:var(--navy);color:#fff;padding:11px 20px;border-radius:14px;
+  box-shadow:0 10px 22px rgba(8,26,64,.22);
+}
+.nav .nav-cta:hover{background:var(--royal);color:#fff}
+.burger{display:none}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;
+  background:
+    radial-gradient(900px 500px at 88% -10%, rgba(33,104,245,.55), transparent 60%),
+    radial-gradient(700px 420px at 8% 110%, rgba(255,194,60,.22), transparent 62%),
+    linear-gradient(160deg,var(--navy) 0%, #0C2A66 48%, #123C8F 100%);
+  color:#fff;overflow:hidden;
+  padding:74px 0 92px;
+}
+.hero::before{
+  content:"";position:absolute;inset:0;opacity:.16;pointer-events:none;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke='%23FFC23C' stroke-width='1.1'%3E%3Cpath d='M60 6 114 60 60 114 6 60Z'/%3E%3Cpath d='M60 26 94 60 60 94 26 60Z'/%3E%3Ccircle cx='60' cy='60' r='6'/%3E%3C/g%3E%3C/svg%3E");
+  background-size:120px 120px;
+}
+.hero-grid{
+  position:relative;display:grid;grid-template-columns:1.08fr .92fr;
+  gap:52px;align-items:center;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:9px;
+  background:rgba(255,194,60,.14);border:1px solid rgba(255,194,60,.45);
+  color:var(--gold);padding:7px 16px;border-radius:999px;
+  font-size:.86rem;font-weight:700;margin-bottom:22px;
+}
+.eyebrow .dot{width:8px;height:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px rgba(255,194,60,.18)}
+.hero h1{
+  font-size:clamp(2.05rem,4.4vw,3.5rem);
+  line-height:1.32;margin-bottom:20px;
+}
+.hero h1 .hl{
+  color:var(--gold);position:relative;display:inline-block;
+}
+.hero h1 .hl::after{
+  content:"";position:absolute;right:0;left:0;bottom:2px;height:10px;
+  background:rgba(255,194,60,.22);border-radius:6px;z-index:-1;
+}
+.hero p.lead{
+  font-size:clamp(1rem,1.5vw,1.14rem);color:#D7E2FA;max-width:33em;font-weight:400;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  padding:15px 28px;border-radius:16px;font-weight:800;font-size:1rem;
+  transition:.2s;border:2px solid transparent;
+}
+.btn svg{width:20px;height:20px;flex:0 0 20px}
+.btn-gold{background:linear-gradient(180deg,#FFD05E,var(--gold-2));color:#3A2500;box-shadow:0 14px 30px rgba(255,164,0,.32)}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 20px 40px rgba(255,164,0,.42)}
+.btn-ghost{border-color:rgba(255,255,255,.34);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.6)}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
+.chip{
+  background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.18);
+  padding:8px 15px;border-radius:999px;font-size:.85rem;font-weight:600;color:#E8EFFF;
+}
+
+/* hero card */
+.id-card{
+  position:relative;display:flex;flex-direction:column;gap:0;padding-bottom:40px;
+  background:linear-gradient(165deg,#fff 0%,#FFF6E4 100%);
+  border-radius:30px;padding:30px 28px 26px;color:var(--ink);
+  box-shadow:var(--shadow-lg);
+  transform:rotate(-1.1deg);
+}
+.id-card::after{
+  content:"";position:absolute;inset:10px;border:1.5px dashed rgba(20,71,199,.18);border-radius:22px;pointer-events:none;
+}
+.id-top{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+.id-mark{width:62px;height:62px;flex:0 0 62px}
+.id-name{font-family:'Aref Ruqaa',serif;font-size:1.5rem;line-height:1.5;color:var(--navy);font-weight:700}
+.id-role{font-size:.82rem;color:var(--royal);font-weight:700}
+.id-rule{height:2px;background:linear-gradient(90deg,var(--gold),transparent);border-radius:2px;margin:6px 0 16px}
+.id-list{display:flex;flex-direction:column;gap:10px}
+.id-list li{list-style:none;display:flex;gap:10px;align-items:flex-start;font-size:.94rem;color:#2A3654;font-weight:500;line-height:1.6}
+.tick{
+  width:22px;height:22px;flex:0 0 22px;border-radius:50%;
+  background:rgba(20,71,199,.1);color:var(--royal);
+  display:grid;place-items:center;font-size:.78rem;font-weight:800;margin-top:3px;
+}
+.stamp{
+  position:absolute;left:-16px;bottom:-18px;
+  background:var(--navy);color:var(--gold);
+  border:2px solid var(--gold);border-radius:16px;
+  padding:10px 16px;font-family:'Reem Kufi',sans-serif;font-weight:700;font-size:.9rem;
+  box-shadow:0 16px 34px rgba(8,26,64,.3);
+  transform:rotate(3deg);text-align:center;line-height:1.5;
+}
+.stamp small{display:block;font-size:.66rem;color:#BFD0F5;font-family:'Tajawal',sans-serif;font-weight:600}
+
+/* ---------- ticker ---------- */
+.ticker{
+  background:var(--gold);color:#3A2500;overflow:hidden;
+  border-bottom:1px solid rgba(0,0,0,.06);
+}
+.ticker-in{
+  display:flex;gap:44px;white-space:nowrap;padding:12px 0;
+  font-weight:800;font-size:.92rem;
+  animation:slide 26s linear infinite;
+}
+.ticker-in span{display:inline-flex;align-items:center;gap:12px}
+.ticker-in span::before{content:"◆";font-size:.62rem;opacity:.55}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(50%)}}
+@media (prefers-reduced-motion:reduce){.ticker-in{animation:none}}
+
+/* ---------- sections ---------- */
+section{padding:86px 0}
+.sec-head{max-width:44em;margin-bottom:44px}
+.sec-tag{
+  display:inline-block;color:var(--royal);font-weight:800;font-size:.84rem;
+  letter-spacing:.06em;margin-bottom:12px;
+  background:rgba(20,71,199,.08);padding:6px 14px;border-radius:999px;
+}
+.sec-head h2{font-size:clamp(1.6rem,3vw,2.3rem);color:var(--navy);margin-bottom:14px}
+.sec-head p{color:var(--muted);font-size:1.03rem}
+
+/* about */
+.about{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.about-copy p{color:#39445E;font-size:1.05rem;margin-bottom:16px}
+.about-copy p strong{color:var(--navy);font-weight:800}
+.about-copy .quote{
+  margin-top:26px;padding:18px 22px;border-right:4px solid var(--gold);
+  background:var(--cream);border-radius:0 16px 16px 0;
+  font-weight:600;color:var(--navy);font-size:1.02rem;
+}
+.facts{display:grid;gap:14px}
+.fact{
+  background:linear-gradient(150deg,#F6F9FF,#fff);
+  border:1px solid var(--line);border-radius:18px;padding:18px 20px;
+  display:flex;gap:14px;align-items:center;box-shadow:var(--shadow-sm);
+}
+.fact .ico{
+  width:44px;height:44px;flex:0 0 44px;border-radius:13px;display:grid;place-items:center;
+  background:rgba(20,71,199,.09);color:var(--royal);
+}
+.fact .ico svg{width:22px;height:22px}
+.fact b{display:block;font-size:.98rem;color:var(--navy);font-family:'Reem Kufi',sans-serif}
+.fact small{color:var(--muted);font-size:.84rem}
+
+/* subjects */
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--r);
+  padding:26px 22px;box-shadow:var(--shadow-sm);
+  transition:.22s;position:relative;overflow:hidden;
+}
+.card::before{
+  content:"";position:absolute;inset-inline:0;top:0;height:4px;
+  background:linear-gradient(90deg,var(--blue),var(--gold));
+  transform:scaleX(0);transform-origin:right;transition:.3s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#CFDCFA}
+.card:hover::before{transform:scaleX(1)}
+.card .ico-lg{
+  width:52px;height:52px;border-radius:15px;display:grid;place-items:center;
+  background:linear-gradient(150deg,#EEF3FF,#E3ECFF);color:var(--royal);margin-bottom:16px;
+}
+.card .ico-lg svg{width:26px;height:26px}
+.card h3{font-size:1.12rem;color:var(--navy);margin-bottom:8px}
+.card p{color:var(--muted);font-size:.92rem;line-height:1.75}
+
+/* steps */
+.steps-wrap{background:var(--navy-2);color:#fff;position:relative;overflow:hidden}
+.steps-wrap::before{
+  content:"";position:absolute;inset:0;opacity:.1;pointer-events:none;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke='%23FFC23C' stroke-width='1.1'%3E%3Cpath d='M60 6 114 60 60 114 6 60Z'/%3E%3Cpath d='M60 26 94 60 60 94 26 60Z'/%3E%3C/g%3E%3C/svg%3E");
+}
+.steps-wrap .sec-head{position:relative}
+.steps-wrap .sec-head h2{color:#fff}
+.steps-wrap .sec-head p{color:#B9C8E8}
+.steps-wrap .sec-tag{background:rgba(255,194,60,.16);color:var(--gold)}
+.steps{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.step{
+  background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);
+  border-radius:var(--r);padding:28px 24px;transition:.2s;
+}
+.step:hover{background:rgba(255,255,255,.1);transform:translateY(-4px)}
+.step .num{
+  width:46px;height:46px;border-radius:14px;display:grid;place-items:center;
+  background:linear-gradient(180deg,#FFD05E,#FFA400);color:#3A2500;
+  font-family:'Tajawal',sans-serif;font-weight:800;font-size:1.35rem;line-height:1;margin-bottom:16px;
+  box-shadow:0 8px 18px rgba(255,164,0,.28);
+}
+.step h3{font-size:1.1rem;margin-bottom:8px;color:#fff}
+.step p{color:#C6D3EF;font-size:.93rem}
+
+/* follow */
+.follow-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.follow{
+  border-radius:26px;padding:30px 26px;color:#fff;position:relative;overflow:hidden;
+  box-shadow:var(--shadow);transition:.24s;min-height:230px;
+  display:flex;flex-direction:column;justify-content:space-between;
+}
+.follow:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.follow.yt{background:linear-gradient(150deg,#B3121B,#E01B25)}
+.follow.fb{background:linear-gradient(150deg,#0B4EA2,#1877F2)}
+.follow.pr{background:linear-gradient(150deg,#0A1F4D,#1447C7)}
+.follow .f-ico{width:52px;height:52px;border-radius:15px;background:rgba(255,255,255,.16);display:grid;place-items:center;margin-bottom:18px}
+.follow .f-ico svg{width:26px;height:26px}
+.follow h3{font-size:1.2rem;margin-bottom:6px}
+.follow p{font-size:.9rem;color:rgba(255,255,255,.86);margin-bottom:18px}
+.follow .go{
+  display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:.9rem;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+  padding:10px 18px;border-radius:12px;align-self:flex-start;
+}
+.follow .go svg{width:16px;height:16px}
+
+/* contact */
+.contact{background:#fff;border-top:1px solid var(--line)}
+.contact-card{
+  background:linear-gradient(150deg,#F4F8FF,#FFFBF1);
+  border:1px solid #DCE5F8;border-radius:30px;padding:44px 40px;
+  display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;
+  box-shadow:var(--shadow-sm);
+}
+.contact-card h2{font-size:clamp(1.5rem,2.6vw,2rem);color:var(--navy);margin-bottom:12px}
+.contact-card p{color:var(--muted);font-size:1rem}
+.phones{display:grid;gap:14px}
+.phone{
+  display:flex;align-items:center;gap:14px;background:#fff;border:1px solid var(--line);
+  border-radius:16px;padding:14px 18px;box-shadow:var(--shadow-sm);transition:.2s;
+}
+.phone:hover{border-color:#BFD2F7;transform:translateX(-4px)}
+.phone .p-ico{width:42px;height:42px;flex:0 0 42px;border-radius:12px;background:rgba(20,71,199,.09);color:var(--royal);display:grid;place-items:center}
+.phone .p-ico svg{width:20px;height:20px}
+.phone .p-txt b{display:block;font-size:1.06rem;color:var(--navy);letter-spacing:.02em;font-family:'Tajawal',sans-serif;font-weight:800;direction:ltr;text-align:right}
+.phone .p-txt small{color:var(--muted);font-size:.8rem}
+.phone.wa .p-ico{background:rgba(37,211,102,.14);color:#1DA851}
+.wa-cta{
+  display:flex;align-items:center;justify-content:center;gap:10px;margin-top:4px;
+  background:linear-gradient(180deg,#2ED573,#1DA851);color:#fff;
+  padding:15px 22px;border-radius:16px;font-weight:800;
+  box-shadow:0 14px 30px rgba(29,168,81,.28);
+}
+.wa-cta svg{width:22px;height:22px}
+
+/* footer */
+footer{background:var(--navy);color:#B9C8E8;padding:46px 0 30px;margin-top:0}
+.foot-in{display:flex;flex-wrap:wrap;gap:26px;justify-content:space-between;align-items:flex-start}
+.foot-brand{display:flex;gap:14px;align-items:center;max-width:30em}
+.foot-brand .brand-name{color:#fff}
+.foot-brand .brand-sub{color:#8FA3CC}
+.foot-brand p{font-size:.86rem;color:#8FA3CC;margin-top:8px;line-height:1.8}
+.foot-links{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:.9rem}
+.foot-links a{color:#C6D3EF;font-weight:600}
+.foot-links a:hover{color:var(--gold)}
+.credit{
+  margin-top:32px;padding-top:20px;border-top:1px solid rgba(255,255,255,.1);
+  display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:space-between;
+  font-size:.82rem;color:#8FA3CC;
+}
+.credit b{color:var(--gold);font-weight:700}
+.credit .nums{direction:ltr;font-weight:700;color:#C6D3EF;letter-spacing:.03em}
+
+/* ---------- responsive ---------- */
+@media (max-width:1000px){
+  .hero-grid{grid-template-columns:1fr;gap:46px}
+  .id-card{max-width:460px;transform:none}
+  .about-grid{grid-template-columns:1fr;gap:34px}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .follow-grid{grid-template-columns:1fr;gap:18px}
+  .steps{grid-template-columns:1fr;gap:16px}
+  .contact-card{grid-template-columns:1fr;padding:32px 24px;gap:28px}
+}
+@media (max-width:760px){
+  .nav{display:none}
+  .burger{
+    display:grid;place-items:center;width:44px;height:44px;border-radius:13px;
+    background:#EEF2FC;color:var(--navy);border:1px solid var(--line);
+  }
+  .hero{padding:46px 0 64px}
+  section{padding:58px 0}
+  .sec-head{margin-bottom:30px}
+  .cards{grid-template-columns:1fr;gap:14px}
+  .card{padding:22px 20px}
+  .id-card{padding:24px 20px 22px;border-radius:24px}
+  .stamp{position:static;align-self:center;width:fit-content;margin-top:18px;transform:none;box-shadow:0 10px 24px rgba(8,26,64,.18)}
+  .hero-actions .btn{width:100%}
+  .follow{min-height:auto;padding:26px 22px}
+  .about-copy .quote{font-size:.97rem;padding:15px 18px}
+  .foot-in{flex-direction:column}
+  .credit{flex-direction:column;gap:8px}
+  .brand-sub{display:none}
+}
+@media (max-width:420px){
+  .wrap{padding:0 16px}
+  .hero h1{font-size:1.85rem}
+}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="brand" href="#top" aria-label="أ/ أحمد ياسر فرحات">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+        <defs>
+          <linearGradient id="bm" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#0A1F4D"/><stop offset="1" stop-color="#1447C7"/>
+          </linearGradient>
+        </defs>
+        <rect width="64" height="64" rx="17" fill="url(#bm)"/>
+        <circle cx="32" cy="32" r="23" fill="none" stroke="#FFC23C" stroke-width="2.2"/>
+        <text x="32" y="45" font-family="'Aref Ruqaa',serif" font-size="33" font-weight="700" fill="#FFC23C" text-anchor="middle">أ</text>
+      </svg>
+      <span class="brand-txt">
+        <span class="brand-name">أ/ أحمد ياسر فرحات</span>
+        <span class="brand-sub">مدرس اللغة العربية · ابتدائي وإعدادي</span>
+      </span>
+    </a>
+    <nav class="nav" aria-label="القائمة الرئيسية">
+      <a href="#about">عني</a>
+      <a href="#subjects">المنهج</a>
+      <a href="#how">طريقة العمل</a>
+      <a href="#follow">القناة والصفحة</a>
+      <a href="https://ametube02-beep.github.io/programs/">برامجي</a>
+      <a class="nav-cta" href="#contact">تواصل معايا</a>
+    </nav>
+    <a class="burger" href="https://ametube02-beep.github.io/programs/" aria-label="برامجي">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><span class="dot"></span> المرحلة الابتدائية والإعدادية</span>
+        <h1>اللغة العربية <span class="hl">أوضح</span><br>وأسهل مما تتخيّل</h1>
+        <p class="lead">
+          أنا أحمد ياسر فرحات، مدرس لغة عربية لطلاب المرحلتين الابتدائية والإعدادية.
+          بشرح النحو والقواعد خطوة بخطوة، بلغة بسيطة وأمثلة من الحياة، لحد ما الدرس يثبت في دماغ الطالب.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="https://wa.me/201030407763?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%A3%D8%B3%D8%AA%D8%A7%D8%B0%20%D8%A3%D8%AD%D9%85%D8%AF%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%AD%D8%B5%D8%B5">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.2 1.2-1.7 1.2-.5.1-1 .1-1.7-.1a12 12 0 0 1-5.6-4.9c-.4-.7-.9-1.6-.9-2.4 0-.9.5-1.4.7-1.6.2-.2.5-.3.6-.3h.5c.2 0 .4 0 .6.5l.8 1.9c.1.2 0 .4-.1.5l-.3.4c-.2.2-.3.3-.1.6.4.7 1 1.4 1.6 1.9.6.4 1.1.7 1.4.8.2.1.4.1.6-.1l.7-.8c.2-.2.3-.2.6-.1l1.8.9c.3.1.4.2.4.3.1.2.1.7-.1 1.3Z"/></svg>
+            احجز على واتساب
+          </a>
+          <a class="btn btn-ghost" href="https://www.youtube.com/@baytalnahw" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8ZM10 15.2V8.8l5.2 3.2-5.2 3.2Z"/></svg>
+            شوف قناة «بيت النحو»
+          </a>
+        </div>
+        <div class="hero-meta">
+          <span class="chip">نحو وقواعد</span>
+          <span class="chip">قراءة ونصوص</span>
+          <span class="chip">إملاء</span>
+          <span class="chip">تعبير</span>
+        </div>
+      </div>
+
+      <div class="id-card">
+        <div class="id-top">
+          <svg class="id-mark" viewBox="0 0 64 64" aria-hidden="true">
+            <defs><linearGradient id="bm2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0A1F4D"/><stop offset="1" stop-color="#1447C7"/></linearGradient></defs>
+            <rect width="64" height="64" rx="17" fill="url(#bm2)"/>
+            <circle cx="32" cy="32" r="23" fill="none" stroke="#FFC23C" stroke-width="2.2"/>
+            <text x="32" y="45" font-family="'Aref Ruqaa',serif" font-size="33" font-weight="700" fill="#FFC23C" text-anchor="middle">أ</text>
+          </svg>
+          <div>
+            <div class="id-name">أحمد ياسر فرحات</div>
+            <div class="id-role">مدرس اللغة العربية</div>
+          </div>
+        </div>
+        <div class="id-rule"></div>
+        <ul class="id-list">
+          <li><span class="tick">✓</span> حصص خصوصية للمرحلتين الابتدائية والإعدادية</li>
+          <li><span class="tick">✓</span> شرح النحو من الأساس بأمثلة سهلة</li>
+          <li><span class="tick">✓</span> دروس يومية مجانية على قناة «بيت النحو»</li>
+          <li><span class="tick">✓</span> محتوى تعليمي على فيسبوك ويوتيوب</li>
+        </ul>
+        <div class="stamp">بيت النحو<small>قناة الدروس اليومية</small></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-in">
+      <span>نحو</span><span>قواعد</span><span>إعراب</span><span>قراءة</span><span>نصوص</span><span>إملاء</span><span>تعبير</span><span>مراجعة</span><span>تأسيس</span>
+      <span>نحو</span><span>قواعد</span><span>إعراب</span><span>قراءة</span><span>نصوص</span><span>إملاء</span><span>تعبير</span><span>مراجعة</span><span>تأسيس</span>
+    </div>
+  </div>
+
+  <section class="about" id="about">
+    <div class="wrap about-grid">
+      <div class="about-copy">
+        <div class="sec-head" style="margin-bottom:22px">
+          <span class="sec-tag">عني</span>
+          <h2>مين أنا، وبشتغل إزاي</h2>
+        </div>
+        <p>
+          أنا <strong>أحمد ياسر فرحات</strong>، مدرس لغة عربية لطلاب المرحلة الابتدائية والإعدادية في الجيزة.
+          شغلي كله قايم على فكرة واحدة: الطالب اللي فاهم <strong>ليه</strong> القاعدة، مش بيحفظها — بيفتكرها.
+        </p>
+        <p>
+          عشان كده الشرح عندي بيبدأ من أمثلة قريبة من كلام الطالب اليومي، وبعدها بنوصل للقاعدة،
+          وبعدها بنطبّق على تدريبات وامتحانات على نفس شكل اللي بيجي في المدرسة.
+        </p>
+        <p>
+          وبجانب الحصص، بعمل محتوى تعليمي مجاني على يوتيوب وفيسبوك، لأن في طلبة كتير
+          محتاجة الشرح يبقى متاح في أي وقت، مش مربوط بحصة.
+        </p>
+        <div class="quote">«اللغة العربية مش مادة تتحفظ.. هي مهارة تتدرّب عليها لحد ما تبقى طبيعة عندك.»</div>
+      </div>
+
+      <div class="facts">
+        <div class="fact">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5V6a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2Z"/><path d="M8 8h7M8 12h7"/></svg></span>
+          <div><b>المرحلة الابتدائية</b><small>تأسيس القراءة والكتابة والقواعد الأساسية</small></div>
+        </div>
+        <div class="fact">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2 8l10 5 10-5-10-5Z"/><path d="M6 10.5V16c0 1.5 2.7 3 6 3s6-1.5 6-3v-5.5"/></svg></span>
+          <div><b>المرحلة الإعدادية</b><small>نحو وقراءة ونصوص وتعبير بمستوى الشهادة الإعدادية</small></div>
+        </div>
+        <div class="fact">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="4"/><path d="M10 9l5 3-5 3V9Z"/></svg></span>
+          <div><b>قناة «بيت النحو» على يوتيوب</b><small>دروس ومقاطع قصيرة لطلاب المدارس</small></div>
+        </div>
+        <div class="fact">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 9V5a3 3 0 0 0-6 0v4"/><path d="M6 9h12v10a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V9Z"/></svg></span>
+          <div><b>صفحة «الأستاذ في اللغة العربية»</b><small>أسئلة وتدريبات ونصائح لأولياء الأمور</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="subjects">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">المنهج</span>
+        <h2>بدرّس إيه بالظبط</h2>
+        <p>فروع اللغة العربية اللي بنشتغل عليها في المرحلتين الابتدائية والإعدادية — من التأسيس لحد المراجعة النهائية.</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <span class="ico-lg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4 12.5-12.5Z"/></svg></span>
+          <h3>النحو والقواعد</h3>
+          <p>المبتدأ والخبر، الأفعال، المرفوعات والمنصوبات، والإعراب — خطوة بخطوة مع تدريب بعد كل فكرة.</p>
+        </article>
+        <article class="card">
+          <span class="ico-lg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5V6a2 2 0 0 1 2-2h6v16H6a2 2 0 0 0-2 2Z"/><path d="M20 19.5V6a2 2 0 0 0-2-2h-6v16h6a2 2 0 0 1 2 2Z"/></svg></span>
+          <h3>القراءة والنصوص</h3>
+          <p>قراءة سليمة، فهم المضمون، واستخراج الجمال في النصوص — بالمهارات اللي بيقيسها الامتحان.</p>
+        </article>
+        <article class="card">
+          <span class="ico-lg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l6-2 9-9a2.8 2.8 0 0 0-4-4l-9 9-2 6Z"/><path d="M14 6l4 4"/></svg></span>
+          <h3>الإملاء والخط</h3>
+          <p>التاء المربوطة والمفتوحة، همزة الوصل والقطع، والتنوين — الأخطاء اللي بتضيّع درجات ببلاش.</p>
+        </article>
+        <article class="card">
+          <span class="ico-lg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 9.3 9.3 0 0 1-3.6-.7L3 21l1.9-5a8.2 8.2 0 0 1-.9-3.6 8.4 8.4 0 0 1 8.4-8.4 8.4 8.4 0 0 1 8.6 8.4Z"/></svg></span>
+          <h3>التعبير</h3>
+          <p>تكوين جملة صحيحة، ترتيب الأفكار، وكتابة موضوع واضح — من أول سطر لآخر سطر.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="steps-wrap" id="how">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">طريقة العمل</span>
+        <h2>تبدأ معايا في ٣ خطوات</h2>
+        <p>مفيش إجراءات معقّدة — كلّمنا واتفقنا على اللي يناسب مستوى الطالب.</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="num">١</div>
+          <h3>كلّمنا على واتساب</h3>
+          <p>ابعت رسالة فيها اسم الطالب والصف، وهرد عليك أنا بنفسي.</p>
+        </div>
+        <div class="step">
+          <div class="num">٢</div>
+          <h3>نحدّد المستوى والمنهج</h3>
+          <p>بنشوف الطالب واقف فين: تأسيس، ولا متابعة منهج، ولا مراجعة قبل الامتحان.</p>
+        </div>
+        <div class="step">
+          <div class="num">٣</div>
+          <h3>نبدأ الحصص</h3>
+          <p>شرح مبسّط، تدريبات، ومتابعة مستمرة لحد ما الدرس يثبت.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="follow">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">القناة والصفحة</span>
+        <h2>تابعني وانت في البيت</h2>
+        <p>دروس مجانية على يوتيوب، وتدريبات وأسئلة على فيسبوك — وكل برامجي في صفحة واحدة.</p>
+      </div>
+      <div class="follow-grid">
+        <a class="follow yt" href="https://www.youtube.com/@baytalnahw" target="_blank" rel="noopener">
+          <div>
+            <div class="f-ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8ZM10 15.2V8.8l5.2 3.2-5.2 3.2Z"/></svg></div>
+            <h3>قناة «بيت النحو»</h3>
+            <p>دروس النحو مرتّبة حسب الصف، ومقاطع قصيرة يومية على يوتيوب.</p>
+          </div>
+          <span class="go">افتح القناة <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 5l-7 7 7 7"/></svg></span>
+        </a>
+        <a class="follow fb" href="https://www.facebook.com/Elostaz.ahmedyaser" target="_blank" rel="noopener">
+          <div>
+            <div class="f-ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.7-3.9 1.1 0 2.2.2 2.2.2v2.4h-1.2c-1.2 0-1.6.8-1.6 1.6V12h2.7l-.4 2.9h-2.3v7A10 10 0 0 0 22 12Z"/></svg></div>
+            <h3>«الأستاذ في اللغة العربية»</h3>
+            <p>أسئلة وتحديات نحوية، ونصائح لأولياء الأمور لمتابعة الطالب.</p>
+          </div>
+          <span class="go">افتح الصفحة <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 5l-7 7 7 7"/></svg></span>
+        </a>
+        <a class="follow pr" href="https://ametube02-beep.github.io/programs/">
+          <div>
+            <div class="f-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4" width="19" height="13" rx="2.5"/><path d="M8 21h8M12 17v4"/></svg></div>
+            <h3>برامجي وتطبيقاتي</h3>
+            <p>كل البرامج اللي عملتها وشغّالة دلوقتي، في صفحة واحدة بروابطها.</p>
+          </div>
+          <span class="go">افتح الصفحة <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 5l-7 7 7 7"/></svg></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div class="contact-card">
+        <div>
+          <span class="sec-tag">تواصل</span>
+          <h2>محتاج تستفسر أو تحجز؟</h2>
+          <p>اتصل أو ابعت واتساب على أي رقم من الرقمين دول، وهرد عليك في أقرب وقت. مناسب لأولياء الأمور والطلاب على حد سواء.</p>
+        </div>
+        <div class="phones">
+          <a class="phone wa" href="https://wa.me/201030407763?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%A3%D8%B3%D8%AA%D8%A7%D8%B0%20%D8%A3%D8%AD%D9%85%D8%AF%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%AD%D8%B5%D8%B5">
+            <span class="p-ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.2 1.2-1.7 1.2-.5.1-1 .1-1.7-.1a12 12 0 0 1-5.6-4.9c-.4-.7-.9-1.6-.9-2.4 0-.9.5-1.4.7-1.6.2-.2.5-.3.6-.3h.5c.2 0 .4 0 .6.5l.8 1.9c.1.2 0 .4-.1.5l-.3.4c-.2.2-.3.3-.1.6.4.7 1 1.4 1.6 1.9.6.4 1.1.7 1.4.8.2.1.4.1.6-.1l.7-.8c.2-.2.3-.2.6-.1l1.8.9c.3.1.4.2.4.3.1.2.1.7-.1 1.3Z"/></svg></span>
+            <span class="p-txt"><b>01030407763</b><small>واتساب — الرقم الأساسي</small></span>
+          </a>
+          <a class="phone" href="tel:+201100282103">
+            <span class="p-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg></span>
+            <span class="p-txt"><b>01100282103</b><small>اتصال أو واتساب</small></span>
+          </a>
+          <a class="wa-cta" href="https://wa.me/201030407763?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%A3%D8%B3%D8%AA%D8%A7%D8%B0%20%D8%A3%D8%AD%D9%85%D8%AF%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D8%AD%D8%B5%D8%A9">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.2 1.2-1.7 1.2-.5.1-1 .1-1.7-.1a12 12 0 0 1-5.6-4.9c-.4-.7-.9-1.6-.9-2.4 0-.9.5-1.4.7-1.6.2-.2.5-.3.6-.3h.5c.2 0 .4 0 .6.5l.8 1.9c.1.2 0 .4-.1.5l-.3.4c-.2.2-.3.3-.1.6.4.7 1 1.4 1.6 1.9.6.4 1.1.7 1.4.8.2.1.4.1.6-.1l.7-.8c.2-.2.3-.2.6-.1l1.8.9c.3.1.4.2.4.3.1.2.1.7-.1 1.3Z"/></svg>
+            ابعت رسالة واتساب دلوقتي
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-in">
+      <div class="foot-brand">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+          <rect width="64" height="64" rx="17" fill="#123C8F"/>
+          <circle cx="32" cy="32" r="23" fill="none" stroke="#FFC23C" stroke-width="2.2"/>
+          <text x="32" y="45" font-family="'Aref Ruqaa',serif" font-size="33" font-weight="700" fill="#FFC23C" text-anchor="middle">أ</text>
+        </svg>
+        <div>
+          <div class="brand-name">أ/ أحمد ياسر فرحات</div>
+          <div class="brand-sub">مدرس اللغة العربية · ابتدائي وإعدادي</div>
+          <p>شرح مبسّط للغة العربية، ودروس مجانية على قناة «بيت النحو» وصفحة «الأستاذ في اللغة العربية».</p>
+        </div>
+      </div>
+      <nav class="foot-links" aria-label="روابط">
+        <a href="#about">عني</a>
+        <a href="#subjects">المنهج</a>
+        <a href="#follow">القناة والصفحة</a>
+        <a href="https://ametube02-beep.github.io/programs/">برامجي</a>
+        <a href="#contact">تواصل</a>
+        <a href="https://www.youtube.com/@baytalnahw" target="_blank" rel="noopener">يوتيوب</a>
+        <a href="https://www.facebook.com/Elostaz.ahmedyaser" target="_blank" rel="noopener">فيسبوك</a>
+      </nav>
+    </div>
+    <div class="credit">
+      <span><b>تطوير أ/ احمد ياسر فرحات</b> · <span class="nums">01100282103 · 01030407763</span></span>
+      <span>© 2026 جميع الحقوق محفوظة</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

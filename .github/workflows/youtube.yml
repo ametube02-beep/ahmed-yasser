@@ -50,7 +50,7 @@ jobs:
                   old = json.load(open(path, encoding="utf-8")).get("videos")
               except Exception:
                   old = None
-          if old == items:
+          if old == items[:12]:
               print("no change")
               sys.exit(0)
 
